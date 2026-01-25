@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Girlfriend ✦</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #ffffff;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      color: #111;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 900px;
+      width: 100%;
+      padding: 24px 16px 40px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .header h1 {
+      font-size: 32px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .header span {
+      font-size: 16px;
+      opacity: 0.6;
+    }/* Foto principal */
+.hero {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 22px;
+  margin-bottom: 28px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* Mural */
+.mural {
+  width: 100%;
+  border-radius: 22px;
+  margin-bottom: 32px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* Galeria */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 36px;
+  font-size: 14px;
+  opacity: 0.5;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container"><div class="header">
+  <h1>My Girlfriend ✦</h1>
+  <span>@heyy.nicoi</span>
+</div>
+
+<!-- Foto inicial (destaque) -->
+<img src="https://i.imgur.com/089MJp8.png" class="hero" alt="">
+
+<!-- Mural -->
+<img src="https://i.imgur.com/MIqVMBi.png" class="mural" alt="">
+
+<!-- Galeria organizada -->
+<div class="gallery">
+  <img src="https://i.imgur.com/crfarsk.jpg" alt="">
+  <img src="https://i.imgur.com/Wbo3HAM.jpg" alt="">
+  <img src="https://i.imgur.com/4EjcBzK.jpg" alt="">
+  <img src="https://i.imgur.com/7FztXT6.jpg" alt="">
+</div>
+
+<div class="footer">✦</div>
+
+  </div>
+</body>
+</html>
