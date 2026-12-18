@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Girlfriend ✦</title>
+  <meta name="description" content="My Girlfriend ✦ — @heyy.nicoi" />
+  <meta name="theme-color" content="#1a1024" />
+  <meta property="og:title" content="My Girlfriend ✦" />
+  <meta property="og:description" content="@heyy.nicoi" />
+  <meta property="og:image" content="https://i.imgur.com/089MJp8.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --night: #1a1024;
+      --night-2: #2a1738;
+      --rose: #ff9fc2;
+      --orchid: #c9a7ff;
+      --pearl: #f8eef4;
+      --mauve: #a68bb8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Outfit', 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 300;
+      color: var(--pearl);
+      background:
+        radial-gradient(60rem 40rem at 15% -10%, rgba(201,167,255,.28), transparent 60%),
+        radial-gradient(50rem 36rem at 95% 10%, rgba(255,159,194,.22), transparent 60%),
+        radial-gradient(60rem 50rem at 50% 110%, rgba(201,167,255,.18), transparent 60%),
+        var(--night);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* estrelinhas de fundo */
+    .stars {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 22%, rgba(255,255,255,.8), transparent),
+        radial-gradient(1px 1px at 28% 68%, rgba(255,255,255,.6), transparent),
+        radial-gradient(1.5px 1.5px at 44% 14%, rgba(255,214,232,.8), transparent),
+        radial-gradient(1px 1px at 62% 82%, rgba(255,255,255,.6), transparent),
+        radial-gradient(1.5px 1.5px at 78% 36%, rgba(220,200,255,.8), transparent),
+        radial-gradient(1px 1px at 90% 72%, rgba(255,255,255,.6), transparent),
+        radial-gradient(1px 1px at 6% 88%, rgba(255,255,255,.5), transparent),
+        radial-gradient(1px 1px at 52% 46%, rgba(255,255,255,.4), transparent);
+    }
+
+    .container {
+      position: relative; z-index: 1;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 56px 20px 64px;
+    }
+
+    /* cabeçalho */
+    .header { text-align: center; margin-bottom: 44px; }
+    .star {
+      display: block;
+      font-size: 30px;
+      color: var(--rose);
+      text-shadow: 0 0 18px rgba(255,159,194,.9), 0 0 40px rgba(201,167,255,.7);
+      animation: twinkle 4s ease-in-out infinite;
+    }
+    .header h1 {
+      margin: 10px 0 12px;
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(42px, 9vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -.01em;
+      background: linear-gradient(100deg, #fff 10%, var(--rose) 55%, var(--orchid) 100%);
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent; color: transparent;
+    }
+    .handle {
+      display: inline-block;
+      padding: 8px 20px;
+      font-size: 16px;
+      letter-spacing: .04em;
+      color: var(--pearl);
+      text-decoration: none;
+      border: 1px solid rgba(248,238,244,.28);
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      backdrop-filter: blur(6px);
+      transition: border-color .25s, background .25s, box-shadow .25s;
+    }
+    .handle:hover {
+      border-color: var(--rose);
+      background: rgba(255,159,194,.12);
+      box-shadow: 0 0 24px rgba(255,159,194,.35);
+    }
+
+    /* fotos: estilo direto nas imagens, como no original */
+    img.photo { display: block; width: 100%; height: auto; cursor: zoom-in; }
+    img.hero {
+      margin: 0 auto 36px;
+      max-width: 620px;
+      padding: 8px;
+      border-radius: 26px;
+      background: linear-gradient(140deg, rgba(255,159,194,.8), rgba(201,167,255,.8));
+      box-shadow: 0 0 70px rgba(255,159,194,.28), 0 28px 60px rgba(0,0,0,.45);
+    }
+    img.mural {
+      margin-bottom: 44px;
+      padding: 6px;
+      border-radius: 26px;
+      background: rgba(255,255,255,.1);
+      box-shadow: 0 24px 50px rgba(0,0,0,.4);
+    }
+    .carousel {
+      overflow: hidden;
+      padding: 18px 0 26px;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    }
+    .track {
+      display: flex;
+      width: max-content;
+      animation: scroll 30s linear infinite;
+    }
+    .carousel:hover .track, .carousel:focus-within .track { animation-play-state: paused; }
+    img.polaroid {
+      flex: none;
+      width: clamp(150px, 42vw, 230px);
+      margin-right: 22px;
+      padding: 9px 9px 30px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 6px;
+      background: var(--pearl);
+      box-shadow: 0 14px 30px rgba(0,0,0,.45);
+      transform: rotate(-2deg);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    img.polaroid:nth-child(even) { transform: rotate(2.5deg); margin-top: 12px; }
+    img.polaroid:hover, img.polaroid:focus-visible {
+      transform: rotate(0deg) scale(1.06);
+      box-shadow: 0 22px 44px rgba(0,0,0,.55), 0 0 30px rgba(255,159,194,.35);
+    }
+    @keyframes scroll { to { transform: translateX(-50%); } }
+
+    .footer {
+      margin-top: 56px;
+      text-align: center;
+      font-size: 22px;
+      color: var(--mauve);
+    }
+    .footer .star { font-size: 22px; display: inline; }
+
+    /* lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 10;
+      display: none;
+      align-items: center; justify-content: center;
+      padding: 24px;
+      background: rgba(18,9,26,.92);
+      backdrop-filter: blur(8px);
+    }
+    .lightbox.open { display: flex; animation: fade .25s ease; }
+    .lightbox img {
+      max-width: min(94vw, 1100px);
+      max-height: 88vh;
+      border-radius: 14px;
+      box-shadow: 0 0 80px rgba(255,159,194,.3);
+    }
+    .lb-btn {
+      position: absolute;
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(248,238,244,.3);
+      background: rgba(255,255,255,.08);
+      color: var(--pearl);
+      font-size: 22px;
+      cursor: pointer;
+    }
+    .lb-btn:hover { background: rgba(255,159,194,.25); }
+    .lb-close { top: 18px; right: 18px; }
+    .lb-prev { left: 14px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 14px; top: 50%; transform: translateY(-50%); }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--rose);
+      outline-offset: 4px;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .55; transform: scale(.88); }
+    }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+      .carousel { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+      .dup { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="header">
+      <span class="star" aria-hidden="true">✦</span>
+      <h1>My Girlfriend ✦</h1>
+      <a class="handle" href="https://www.instagram.com/heyy.nicoi" target="_blank" rel="noopener">@heyy.nicoi</a>
+    </header>
+
+    <img class="photo hero" src="https://i.imgur.com/089MJp8.png" alt="Foto principal" tabindex="0">
+
+    <img class="photo mural" src="https://i.imgur.com/MIqVMBi.png" alt="Mural de fotos" tabindex="0">
+
+    <section class="carousel" aria-label="Galeria de fotos">
+      <div class="track">
+        <img class="photo polaroid" src="https://i.imgur.com/crfarsk.jpg" alt="Foto 1" tabindex="0">
+        <img class="photo polaroid" src="https://i.imgur.com/Wbo3HAM.jpg" alt="Foto 2" tabindex="0">
+        <img class="photo polaroid" src="https://i.imgur.com/4EjcBzK.jpg" alt="Foto 3" tabindex="0">
+        <img class="photo polaroid" src="https://i.imgur.com/7FztXT6.jpg" alt="Foto 4" tabindex="0">
+        <img class="photo polaroid dup" src="https://i.imgur.com/crfarsk.jpg" alt="" aria-hidden="true" data-i="2">
+        <img class="photo polaroid dup" src="https://i.imgur.com/Wbo3HAM.jpg" alt="" aria-hidden="true" data-i="3">
+        <img class="photo polaroid dup" src="https://i.imgur.com/4EjcBzK.jpg" alt="" aria-hidden="true" data-i="4">
+        <img class="photo polaroid dup" src="https://i.imgur.com/7FztXT6.jpg" alt="" aria-hidden="true" data-i="5">
+      </div>
+    </section>
+
+    <div class="footer"><span class="star" aria-hidden="true">✦</span></div>
+  </main>
+
+  <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lb-btn lb-close" type="button" aria-label="Fechar">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+    <img id="lb-img" alt="" />
+    <button class="lb-btn lb-next" type="button" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script>
+    (function () {
+      var frames = Array.prototype.slice.call(document.querySelectorAll('img.photo:not(.dup)'));
+      var lb = document.getElementById('lb');
+      var lbImg = document.getElementById('lb-img');
+      var current = 0;
+
+      function show(i) {
+        current = (i + frames.length) % frames.length;
+        var img = frames[current];
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+      }
+      function open(i) { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+      function close() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+
+      frames.forEach(function (f, i) {
+        f.addEventListener('click', function () { open(i); });
+        f.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+      });
+      document.querySelectorAll('img.dup').forEach(function (d) {
+        d.addEventListener('click', function () { open(Number(d.dataset.i)); });
+      });
+      lb.querySelector('.lb-close').addEventListener('click', close);
+      lb.querySelector('.lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(current - 1); });
+      lb.querySelector('.lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(current + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+      document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
